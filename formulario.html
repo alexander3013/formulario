@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- FORMULARIO -->
+    <section class="form-egresados container">
+      <form method="post" autocomplete="off">
+          <h2>Registro de Egresados</h2>
+
+          <div class="input-group">
+              <div class="input-container">
+                  <label for="dni">DNI</label>
+                  <input type="text" id="dni" name="dni" placeholder="Ingrese su DNI" required>
+                  <i class="fa-solid fa-id-card"></i>
+              </div>
+              <div class="input-container">
+                  <label for="name">Apellidos y Nombres</label>
+                  <input type="text" id="name" name="name" placeholder="Nombre completo" required>
+                  <i class="fa-solid fa-user"></i>
+              </div>
+          </div>
+
+          <div class="input-group">
+              <div class="input-container">
+                  <label for="phone">Celular</label>
+                  <input type="tel" id="phone" name="phone" placeholder="Número de celular" required>
+                  <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="input-container">
+                  <label for="email">Correo electrónico</label>
+                  <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                  <i class="fa-solid fa-envelope"></i>
+              </div>
+          </div>
+
+          <div class="input-group">
+              <div class="input-container">
+                  <label for="programa">Programa de Estudios</label>
+                  <select id="programa" name="programa" required>
+                      <option value="">Seleccione su programa</option>
+                      <option value="Administración">Administración</option>
+                      <option value="Contabilidad">Contabilidad</option>
+                      <option value="Computación e Informática">Computación e Informática</option>
+                  </select>
+                  <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div class="input-container">
+                  <label for="anio">Año de Egreso</label>
+                  <input type="number" id="anio" name="anio" min="2000" max="2025" required>
+                  <i class="fa-solid fa-calendar"></i>
+              </div>
+          </div>
+
+          <div class="input-container">
+              <label for="message">Detalles de su egreso</label>
+              <textarea id="message" name="message" placeholder="Año, logros, situación laboral actual..." rows="4"></textarea>
+          </div>
+
+          <div class="btn-group">
+              <button type="submit" name="send" class="btn">
+                  <i class="fa-solid fa-paper-plane"></i> Registrar Egresado
+              </button>
+              <button type="reset" class="btn btn-reset">
+                  <i class="fa-solid fa-eraser"></i> Limpiar Formulario
+              </button>
+          </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
